@@ -1,0 +1,12 @@
+evaluation/Results/*
+__pycache__/
+.idea/**
+*.pyc
+*.xml
+*.png
+*.csv
+*.feather
+*.xz
+*.json
+*.pyc.*
+*.dat
